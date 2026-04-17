@@ -28,9 +28,9 @@
 	while(rs.next()) {
 		String userid      = rs.getString("id");
 		String ousername   = rs.getString("name");
-		String useremail   = rs.getString("email");
+		String email   = rs.getString("email");
 		
-		tag += "<li>" + userid + ","+ ousername + "," + useremail + "</li>";
+		tag += "<li>" + userid + ","+ ousername + "," + email + "</li>";
 	}
 	
 	rs.close();
